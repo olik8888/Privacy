@@ -1,131 +1,154 @@
-Privacy Policy
+Privacy Policy for Mine Puzzle
 
-Ldinka ("developer") built the Minesweeper app as an Ad Supported app. This SERVICE
-("app") is provided by at no cost and is intended for use as is.
+Last updated: 27 December 2026
 
-This privacy policy is used to inform you regarding policies with the collection, use, and 
-disclosure of Personal Information if anyone decided to use this Service.
+This Privacy Policy applies to the mobile game "Mine Puzzle" for Android
+(package name ldinka.libgdx.minesweeper, previously published as
+"Minesweeper"), referred to below as "the Game". The Game is published on
+Google Play by the developer "brain puzzle unblock" (Ldinka), referred to
+below as "the developer", "I" or "me".
 
-
-1. Overview
-
-The app uses advertising (and in app payments) to make revenue. The app uses third party
-libraries for advertising which may collect and share personal information with third
-parties.
-
-Links to privacy policies of third party service providers used in the app
-
-Google Play Services    https://www.google.com/policies/privacy/
-AdMob                   https://support.google.com/admob/answer/6128543
+The Game is free and is supported by advertising.
 
 
-2. Sharing Your Information
+1. Summary
 
-The developer will share personal information with third parties only in the ways that are 
-described in this privacy statement.
-
-Your personal information may be disclosed:
-* As required by law, such as to comply with a subpoena, or similar legal process.
-* To any other third party with your prior consent to do so.
-
-
-3. What information are collected and why
-
-3.1 AdMob
-
-AdMob, is Google's mobile app advertising platform designed specifically for app
-developers. In order to understand Google's use of Data, consult Google's partner policy.
-
-Personal Data:
-* Online identifiers, including cookie identifiers
-* IP addresses
-* Device identifiers
-* Client identifiers 
-* unique device identifiers for advertising (Google Advertiser ID or IDFA, for example)
-* Usage Data.
-
-Retention:
-Google anonymizes the log data by removing part of the IP address (after 9 months) and 
-cookie information (after 18 months)
-
-Online resources:
-* Privacy Policy                https://www.google.com/policies/technologies/ads/
-* Opt out                       https://www.google.com/settings/ads
-* Service Information           https://privacy.google.com/businesses/adsservices/
-* Partner policy                https://policies.google.com/technologies/partner-sites
-* Ad technology providers       https://support.google.com/admob/answer/9012903
+* The Game does not ask you to create an account and does not ask for your
+  name, email address, phone number, contacts, photos or files.
+* Your game settings, records and hints are stored only on your device.
+* The Game shows ads and measures how it is used. For this it contains
+  software libraries (SDKs) of third parties, listed in section 3. These
+  libraries collect certain data from your device and send it to the
+  companies that provide them.
+* I do not sell your data and I do not have access to data that identifies
+  you by name.
 
 
-3.2 Google Play Services
+2. What data is collected and why
 
-Google Play Services offers APIs and security services to the Android developer ecosystem.
-Google acts as a data controller for any personal data processed in Google Play Services,
-and offers user notices and consents about the use of personal data in the service’s user
-interface in Android.
+The Game itself does not collect personal data. The third-party libraries
+included in the Game may collect the following data automatically:
 
-Collected informations:
-* Device information
-* Log information
-* Location information
-* Unique application numbers
-* Local storage
-* Cookies and similar technologies
+* Device and advertising identifiers: the Android advertising ID, the app
+  set ID, an app-instance ID and similar identifiers assigned by the
+  libraries.
+* IP address, which may be used to estimate your general location
+  (country, region or city). The Game does not request location permission
+  and does not collect precise location.
+* Device information: device model, operating system version, language,
+  screen size, network type and mobile carrier.
+* App activity: app launches, sessions, screens viewed, and your
+  interaction with ads (views, taps, video completions).
+* Diagnostics: crash logs and performance data of the Game and of the
+  libraries.
 
-Google use the collected information to provide, maintain, protect and improve Google's
-services, to develop new ones, and to protect Google and the users. Google also use this
-information to offer you tailored content – like giving you more relevant search results
-and ads.
+This data is used for the following purposes:
 
-Online resources:
-* Google Terms of Service      https://policies.google.com/terms
-* Google Privacy Policy        https://policies.google.com/privacy
-
-
-4. Security
-
-I am striving to use commercially acceptable means of protecting your Personal
-Information. But remember that no method of transmission over the internet, or method of 
-electronic storage is 100% secure and reliable, and I cannot guarantee its absolute
-security.
+* showing ads, including personalised ads where you have agreed to them;
+* limiting how often you see the same ad and measuring ad performance;
+* detecting fraud and invalid ad traffic and keeping the service secure;
+* analytics: understanding how the Game is used so that it can be improved;
+* finding and fixing errors.
 
 
-5. Links to Other Sites
+3. Third parties that receive data
 
-This Service may contain links to other sites. If you click on a third-party link, you 
-will be directed to that site. Note that these external sites are not operated by me.
-Therefore, I strongly advise you to review the Privacy Policy of these websites. I have 
-no control over and assume no responsibility for the content, privacy policies, or 
-practices of any third-party sites or services.
+Ads in the Game are delivered through the CAS.AI mediation platform, which
+passes ad requests to the advertising networks listed below. Each company
+processes data under its own privacy policy.
+
+Advertising mediation
+* CAS.AI (CleverAdsSolutions)      https://cas.ai/privacy-policy/
+
+Advertising networks
+* Google AdMob                     https://policies.google.com/privacy
+                                   https://policies.google.com/technologies/partner-sites
+* AppLovin                         https://legal.applovin.com/privacy/
+* Unity Ads and ironSource         https://unity.com/legal/privacy-policy
+  (Unity LevelPlay)
+* Liftoff Monetize (Vungle)        https://liftoff.ai/privacy-policy/
+* InMobi                           https://advertising.inmobi.com/privacy-policy
+* Mintegral                        https://www.mintegral.com/en/privacy
+* Pangle                           https://www.pangleglobal.com/privacy/enduser-en
+* Bigo Ads                         https://www.bigoads.com/privacy
+* Yandex Ads                       https://yandex.com/legal/confidential/en/
+* Meta Audience Network            https://www.facebook.com/privacy/policy/
+* YSO Network                      https://www.ysocorp.com/privacy-policy
+* Moloco                           https://www.moloco.com/terms-and-policies/privacy-portal
+* Monetrix
+* CAS Exchange (operated by CAS.AI) https://cas.ai/privacy-policy/
+
+Analytics
+* Google Analytics for Firebase    https://firebase.google.com/support/privacy
+                                   https://policies.google.com/privacy
+* AppMetrica (Yandex), included    https://yandex.com/legal/confidential/en/
+  with the Yandex Ads library
+
+Platform services
+* Google Play Services             https://policies.google.com/privacy
+
+These companies may be located, and may process data, outside your country.
 
 
-6. Children’s Privacy
+4. Your choices
 
-These Services do not address anyone under the age of 16. I do not knowingly collect 
-personally identifiable information from children under 16. In the case I discover that 
-a child under 16 has provided me with personal information, I immediately delete those 
-informations. If you are a parent or guardian and you are aware that your child has
-provided personal information, please contact me so that I will be able to do necessary
-actions.
-
-
-7. Distribution
-
-The only official channel for distribution of this app are:
-* Google Play Store                https://play.google.com/
-* XDA Developers Android Forum     https://www.xda-developers.com/
-
-Any other mode of distribution is not official and thus, is not maintained by the developer.
-This privacy policy is effective to distribution made on official channel only.
+* Consent in the European Economic Area, the United Kingdom and
+  Switzerland. When you first start the Game in these regions, you are
+  asked whether you agree to the use of your data for personalised
+  advertising. If you do not agree, you will still see ads, but they will
+  not be based on your personal data.
+* You can change your choice
+  at any time in the Game: Settings, item "Ad consent" ("For EU").
+* Advertising ID. In your device settings (Settings > Google > Ads, or
+  Settings > Privacy > Ads) you can reset or delete your advertising ID.
+  After deletion, the libraries no longer receive it.
+* Google ad settings: https://myadcenter.google.com/
+* You can stop all data collection by the Game by uninstalling it.
 
 
-8. Changes to This Privacy Policy
+5. Data retention and deletion
 
-This policy may be updated from time to time.
+I do not keep any database of players and I do not store data that
+identifies you. Data collected by the third-party libraries is stored by
+the companies listed in section 3 for the periods set out in their privacy
+policies. To access or delete that data, please use the tools described in
+their policies. If you need help with a request, write to me at the
+address below and I will assist as far as I am able to.
+
+Data stored on your device (settings, records, hints) is removed when you
+uninstall the Game or clear its data.
 
 
-Contact me
+6. Security
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to
-contact me.
+Data is sent by the third-party libraries directly from your device to the
+companies listed in section 3. No method of transmission over the internet
+or of electronic storage is completely secure, and I cannot guarantee
+absolute security.
 
-LdinkaApps@gmail.com
+
+7. Children
+
+The Game is not directed to children under 16, and I do not knowingly
+collect personal data from children. If you are a parent or guardian and
+believe that your child has provided personal data through the Game,
+please contact me.
+
+
+8. Links to other sites
+
+Ads may contain links to other apps and websites. I do not control them
+and am not responsible for their content or privacy practices.
+
+
+9. Changes to this policy
+
+This policy may be updated from time to time. The current version is
+always available at this address, and the date at the top shows when it
+was last changed.
+
+
+Contact
+
+If you have questions about this Privacy Policy, write to:
+prokhorovaolgacy@gmail.com
