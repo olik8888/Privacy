@@ -1,131 +1,142 @@
-Privacy Policy
+Privacy Policy for Solid Color Wallpapers
 
-Ldinka ("developer") built the Solid Color Wallpapers app as an Ad Supported app. This SERVICE
-("app") is provided by at no cost and is intended for use as is.
+Last updated: 31 December 2026
 
-This privacy policy is used to inform you regarding policies with the collection, use, and 
-disclosure of Personal Information if anyone decided to use this Service.
+This Privacy Policy applies to the Android app "Solid Color Wallpapers"
+(package name olga.moi.color), version 7.0 and later, referred to below as
+"the App". The App is published on Google Play by the developer
+"ProHola Apps", referred to below as "the developer", "I" or "me".
 
-
-1. Overview
-
-The app uses advertising (and in app payments) to make revenue. The app uses third party
-libraries for advertising which may collect and share personal information with third
-parties.
-
-Links to privacy policies of third party service providers used in the app
-
-Google Play Services    https://www.google.com/policies/privacy/
-AdMob                   https://support.google.com/admob/answer/6128543
+The App is free and is supported by advertising. You can remove the ads with
+an in-app purchase.
 
 
-2. Sharing Your Information
+1. In short
 
-The developer will share personal information with third parties only in the ways that are 
-described in this privacy statement.
-
-Your personal information may be disclosed:
-* As required by law, such as to comply with a subpoena, or similar legal process.
-* To any other third party with your prior consent to do so.
-
-
-3. What information are collected and why
-
-3.1 AdMob
-
-AdMob, is Google's mobile app advertising platform designed specifically for app
-developers. In order to understand Google's use of Data, consult Google's partner policy.
-
-Personal Data:
-* Online identifiers, including cookie identifiers
-* IP addresses
-* Device identifiers
-* Client identifiers 
-* unique device identifiers for advertising (Google Advertiser ID or IDFA, for example)
-* Usage Data.
-
-Retention:
-Google anonymizes the log data by removing part of the IP address (after 9 months) and 
-cookie information (after 18 months)
-
-Online resources:
-* Privacy Policy                https://www.google.com/policies/technologies/ads/
-* Opt out                       https://www.google.com/settings/ads
-* Service Information           https://privacy.google.com/businesses/adsservices/
-* Partner policy                https://policies.google.com/technologies/partner-sites
-* Ad technology providers       https://support.google.com/admob/answer/9012903
+* You do not need an account. The App does not ask for your name, email
+  address, phone number or contacts.
+* Your photos and drawings are not sent to me or to the companies listed
+  in section 4.
+* The App shows ads, counts how its features are used and reports crashes.
+  For this it contains software of other companies. That software collects
+  data from your device and sends it to those companies.
 
 
-3.2 Google Play Services
+2. Your photos and drawings
 
-Google Play Services offers APIs and security services to the Android developer ecosystem.
-Google acts as a data controller for any personal data processed in Google Play Services,
-and offers user notices and consents about the use of personal data in the service’s user
-interface in Android.
+When you choose your own photo for a wallpaper, the App saves a smaller copy
+of it inside the App on your device. The original in your gallery is not
+changed. Drawings and wallpaper settings are also saved on your device.
 
-Collected informations:
-* Device information
-* Log information
-* Location information
-* Unique application numbers
-* Local storage
-* Cookies and similar technologies
-
-Google use the collected information to provide, maintain, protect and improve Google's
-services, to develop new ones, and to protect Google and the users. Google also use this
-information to offer you tailored content – like giving you more relevant search results
-and ads.
-
-Online resources:
-* Google Terms of Service      https://policies.google.com/terms
-* Google Privacy Policy        https://policies.google.com/privacy
+If backup is turned on in your Android settings, Android may include the
+App's data, with these copies, in the backup of your own Google account. I
+have no access to that backup.
 
 
-4. Security
+3. What data is collected and why
 
-I am striving to use commercially acceptable means of protecting your Personal
-Information. But remember that no method of transmission over the internet, or method of 
-electronic storage is 100% secure and reliable, and I cannot guarantee its absolute
-security.
+Software of other companies in the App may collect:
 
+* Device and advertising identifiers, for example the Android advertising ID.
+* IP address, from which your approximate location (country, region or city)
+  can be estimated. The App does not ask for location permission and does not
+  collect your precise location.
+* Device information: model, Android version, language, network type.
+* App activity: launches, screens opened, features used, types of wallpapers
+  chosen, views and taps on ads.
+* Purchases in the App: the product and its price.
+* Crash reports, diagnostics and performance data.
 
-5. Links to Other Sites
+This data is used to:
 
-This Service may contain links to other sites. If you click on a third-party link, you 
-will be directed to that site. Note that these external sites are not operated by me.
-Therefore, I strongly advise you to review the Privacy Policy of these websites. I have 
-no control over and assume no responsibility for the content, privacy policies, or 
-practices of any third-party sites or services.
-
-
-6. Children’s Privacy
-
-These Services do not address anyone under the age of 16. I do not knowingly collect 
-personally identifiable information from children under 16. In the case I discover that 
-a child under 16 has provided me with personal information, I immediately delete those 
-informations. If you are a parent or guardian and you are aware that your child has
-provided personal information, please contact me so that I will be able to do necessary
-actions.
+* make the App work and load its settings;
+* show ads, including personalized ads where this is allowed;
+* measure ads and protect against fraud;
+* understand how the App is used and improve it;
+* find and fix errors.
 
 
-7. Distribution
+4. Who receives the data
 
-The only official channel for distribution of this app are:
-* Google Play Store                https://play.google.com/
-* XDA Developers Android Forum     https://www.xda-developers.com/
+Google services
+* Google Analytics for Firebase (statistics), Firebase Crashlytics (crash
+  reports), Firebase Remote Config (App settings)
+                                   https://firebase.google.com/support/privacy
+* Google Play Billing (purchases)  https://policies.google.com/privacy
 
-Any other mode of distribution is not official and thus, is not maintained by the developer.
-This privacy policy is effective to distribution made on official channel only.
+Google Play processes the payment. I can see order details such as the order
+number, date and amount, but I do not receive your card details.
+
+Advertising
+Ads are delivered through the CAS.AI platform, which works with these
+advertising networks:
+* CAS.AI, CAS Exchange             https://cas.ai/privacy-policy/
+* Google AdMob                     https://policies.google.com/technologies/partner-sites
+* AppLovin                         https://legal.applovin.com/privacy/
+* Unity Ads, ironSource            https://unity.com/legal/privacy-policy
+* Liftoff Monetize (Vungle)        https://liftoff.ai/privacy-policy/
+* InMobi                           https://advertising.inmobi.com/privacy-policy
+* Mintegral                        https://www.mintegral.com/en/privacy
+* Pangle                           https://www.pangleglobal.com/privacy/enduser-en
+* Bigo Ads                         https://www.bigoads.com/privacy
+* Yandex Ads                       https://yandex.com/legal/confidential/en/
+* Meta Audience Network            https://www.facebook.com/privacy/policy/
+* YSO Network                      https://www.ysocorp.com/privacy-policy
+* Moloco                           https://www.moloco.com/terms-and-policies/privacy-portal
+* Monetrix
+
+Statistics included with Yandex Ads
+* AppMetrica                       https://yandex.com/legal/confidential/en/
+
+Each company handles data under its own privacy policy and may process it
+outside your country.
 
 
-8. Changes to This Privacy Policy
+5. Your choices
 
-This policy may be updated from time to time.
+* Consent. In regions where the law requires it, a form asks for your choice
+  about the use of your data for advertising. You can open it again in the
+  App: Settings, item "Ad consent".
+* Advertising ID. You can reset or delete it in your Android settings, in the
+  section Google > Ads or Privacy > Ads. After that, apps can no longer use
+  the old ID to personalize ads.
+* Google ad settings: https://myadcenter.google.com/
+* Purchase. After you buy ad removal, the App no longer shows ads.
+* Uninstalling the App stops it from collecting data.
 
 
-Contact me
+6. Storage and deletion
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to
-contact me.
+Photos, drawings and settings saved in the App are deleted from your device
+when you clear the App's data or uninstall the App. A copy in your Google
+account backup, if there is one, is managed in your Google account.
 
-LdinkaApps@gmail.com
+I do not keep my own database of users. Data collected by the companies in
+section 4 is stored by them for the periods set in their policies. The App
+has no function for requesting deletion of that data. Please use the tools
+described in those companies' policies.
+
+
+7. Security
+
+Data is sent from your device to the companies listed in section 4. No
+method of sending or storing data is completely secure, and I cannot
+guarantee absolute security.
+
+
+8. Children
+
+The App is not intended for children under 16, and I do not knowingly collect
+personal data from them. If you believe that a child has provided personal
+data, please contact me.
+
+
+9. Changes
+
+This policy may be updated. The current version is always at this address,
+and the date at the top shows when it was last changed.
+
+
+Contact
+
+prokhorovaolgacy@gmail.com
